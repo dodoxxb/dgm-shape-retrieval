@@ -1,0 +1,13 @@
+DGM Shape Retrieval
+Copyright 2026 the DGM Shape Retrieval contributors
+
+The original software in this repository is licensed under the Apache
+License, Version 2.0. This license does not cover the accompanying paper,
+third-party software, or datasets. Third-party software obtained through
+dependency installation retains its own terms and notices.
+
+We thank the FAUST and TOSCA authors for the mesh benchmarks, the developers
+of the numerical and geometry tools used in the experiments, and the
+providers of Kids, SHREC20B, potpourri3d, and pyFM for resources used in
+exploratory work. No meshes or third-party code are bundled in this update.
+See docs/RESOURCES.md for provider links and the resources' roles.

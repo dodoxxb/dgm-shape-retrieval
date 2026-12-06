@@ -1,6 +1,7 @@
 # Reproduce the Core Experiments
 
 Run commands from the repository root after installing `requirements.txt`.
+See [data and credits](RESOURCES.md) for data providers, citation links, and license boundaries.
 
 ## Data
 
@@ -37,10 +38,11 @@ python -m dgm audit --features features --output runs/wks-base --rules direct G1
 python -m dgm audit --features features --output runs/wks-smooth --rules direct G1 \
   --banks WKS48 --readout smooth
 python -m dgm audit --features features --output runs/gallery --banks HKS48 WKS48 Self96
+python -m tools.benchmark_gallery --sizes 128 512 1024
 ```
 
 `Moments2` and `Self96` share twice-diffused fields. The first compares seed-conditioned relation summaries; the second estimates diagonal responses. For the scale-metric grid, rerun each candidate (`identity`, `contrast`, `smooth`, `rotation`, `log`) for HKS48, WKS48, or Self4, with unique outputs. For Self96 compare against the default seven-channel baseline separately; contrast or smoothing should apply to its four ordered scale values (`Self4`), not to the appended bands.
 
 `AP` in `all_cells.csv` is mAP. The target `tosca,faust_reg,WKS48,G1` row tests the TOSCA fit on FAUST-Reg. Native cells (`source == target`) are development, not independent generalization. Keep `--seeds 13 14 15` for reported averages. Use fresh output directories. `--batched` changes sparse back-substitution batching for extraction, not the descriptor definition. Minor differences across libraries, mesh copies or ARPACK builds are possible; judge results with the documented metric precision rather than bitwise spectral equality.
 
-The code-only package does not reproduce every archival appendix figure, past split sensitivity analysis, or whole-pipeline timing sweep. It does not include fitted arrays or generated scores.
+[Supplementary protocols](SUPPLEMENTARY_PROTOCOL.md) records the setup of the scalar, capacity, fusion and perturbation experiments and distinguishes rerunnable repository commands from the original research workflows. The code-only package does not reproduce every appendix figure or whole-pipeline timing sweep. It does not include fitted arrays or generated scores.

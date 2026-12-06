@@ -1,7 +1,0 @@
-This is an author-review source package, not a grant of an open-source license.
-Confirm project code ownership and the intended software license with the
-authors' institutions before making the repository public. Replace this file
-with the approved license and update the README and citation metadata.
-
-FAUST and TOSCA meshes are not included. Any software license for this
-repository does not grant rights to the datasets or other third-party assets.

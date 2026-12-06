@@ -1,7 +1,9 @@
 cff-version: 1.2.0
-message: "If you use this software, cite the accompanying preprint and identify the code revision used."
+message: "Please cite version 2 of the accompanying arXiv preprint and identify the code revision used."
 title: "Rethinking Descriptor Evaluation in 3D Shape Retrieval: Reproduction Code"
 type: software
+license: Apache-2.0
+repository-code: https://github.com/dodoxxb/dgm-shape-retrieval
 authors:
   - family-names: Du
     given-names: Zhicheng
@@ -21,7 +23,7 @@ authors:
     given-names: Lan
 preferred-citation:
   type: unpublished
-  title: "Auditing Training-Free 3D Shape Retrieval with Diffused Geodesic Moments"
+  title: "Rethinking Descriptor Evaluation in 3D Shape Retrieval"
   authors:
     - family-names: Du
       given-names: Zhicheng
@@ -41,4 +43,4 @@ preferred-citation:
       given-names: Lan
   year: 2026
   doi: 10.48550/arXiv.2605.29004
-  url: https://arxiv.org/abs/2605.29004
+  url: https://arxiv.org/abs/2605.29004v2
