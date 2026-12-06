@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this software, cite the accompanying preprint and identify the code revision used."
+title: "Rethinking Descriptor Evaluation in 3D Shape Retrieval: Reproduction Code"
+type: software
+authors:
+  - family-names: Du
+    given-names: Zhicheng
+  - family-names: Liu
+    given-names: Changyue
+  - family-names: Xi
+    given-names: Wenji
+  - family-names: Xie
+    given-names: Zhaotian
+  - family-names: Deng
+    given-names: Zhuo
+  - family-names: Zhang
+    given-names: Ziheng
+  - family-names: Liu
+    given-names: Yang
+  - family-names: Ma
+    given-names: Lan
+preferred-citation:
+  type: unpublished
+  title: "Auditing Training-Free 3D Shape Retrieval with Diffused Geodesic Moments"
+  authors:
+    - family-names: Du
+      given-names: Zhicheng
+    - family-names: Liu
+      given-names: Changyue
+    - family-names: Xi
+      given-names: Wenji
+    - family-names: Xie
+      given-names: Zhaotian
+    - family-names: Deng
+      given-names: Zhuo
+    - family-names: Zhang
+      given-names: Ziheng
+    - family-names: Liu
+      given-names: Yang
+    - family-names: Ma
+      given-names: Lan
+  year: 2026
+  doi: 10.48550/arXiv.2605.29004
+  url: https://arxiv.org/abs/2605.29004
